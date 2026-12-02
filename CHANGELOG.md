@@ -1,5 +1,64 @@
 # Changelog
 
+## 2026-12-02
+
+### device_xiaomi_garnet
+
+- 8445fa7 garnet: audio: Register shoebox effect in audio_effects.xml
+- a60aed8 garnet: Drop audio.offload.video from vendor.prop
+- 7c3990a garnet: Enable lazy RCU on all CPUs
+- 6f357c2 Revert "garnet: power: tune powerhint for battery"
+- 649c16d garnet: audio: Remove V4A/DSEE effects and add MiSound FX
+- 052ce48 garnet: props: enable display idle timer
+- 5b4c778 garnet: power: tune powerhint for battery
+- 44f5f9a garnet: fix charge limit write failure and stop mi_thermald overriding it
+- 5fea373 garnet: audio: Add ViPER4Android effect
+- 1f3f338 garnet: Enable R8 optimizations for system_server and SystemUI
+- ebd0842 garnet: Drop add_power_save (already set in vendor) and silence noisy log tags
+- d619524 garnet: Add missing RKPD props from stock rom
+
+### vendor_xiaomi_garnet
+
+- No new commits.
+
+### device_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### vendor_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### hardware_dolby
+
+- 5839697 dolby: Patch libmisoundfx to use libstagefright_foundation-v33
+- ba88964 dolby: Enable MiSound before pushing EQ and scenario params
+- 1fdbb6d dolby: Disable playback audio offload for MiSound & Dolby DSP
+- bebd632 dolby: force MiSound ADSP commit on live scenario, 3D, and EQ changes
+- 3359040 dolby: re-assert MiSound music gate after enable for fresh boot
+- 4a8f0c9 dolby: fix track-switch effect drop, MiSound activation, and live EQ/profile writes
+- c241076 dolby: fix MiSound not applying and effects lost on track change
+- 54f2b2d dolby: enforce exclusive engine routing, smooth track transitions, and MiSound reset recovery
+- 0ea6026 dolby: fix audioserver deadlock, UI switch lag, qcbassboost, and ViPER bass sliders
+- b6083fd dolby: add prebuilt libshoebox soundfx library
+- 7cb73b4 dolby: fix qcbassboost silence, MiSound cycle, AudioServer recovery, and ViPER bass/dynamic filters
+- 883f5a8 dolby: Cycle MiSound enable in-place on wake to avoid SystemUI ANR
+- f5a0f16 dolby: Stop sending MiSound param 18 to prevent scenario reset
+- a7a50e0 dolby: Fix MiSound activation after long master-switch idle cycle
+- 5805d92 dolby: Fix Bluetooth A2DP stuttering and dropouts with Dolby Atmos
+- bafa443 dolby: Polish Material 3 Expressive UI redesign
+- ff801bc dolby: Add MiSound (libmisoundfx) backend and mutually exclusive engine selector
+- 10d3fcc dolby: Integrate ViPER audio improvements
+
+### Kernel
+
+- [android_kernel_xiaomi_sm7435](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435/commits/16.2/)
+
+### Kernel Modules
+
+- [android_kernel_xiaomi_sm7435-modules](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435-modules/commits/lineage-23.2/)
+
+
 ## 2026-11-23
 
 ### device_xiaomi_garnet
@@ -35,7 +94,6 @@
 - 5ea9fdf garnet: Provide the legacy CamX JPEG override symbol
 - 78d2432 Welcome to 6.6
 - 63f816e garnet: props: enable display idle timers
-- e8f1638 garnet: power: tune powerhint for battery
 - aae2e10 Revert "garnet: Move c2_manifest_vendor.xml to device tree"
 - 0db5e77 garnet: Restart the audio HAL once when the smart PA is first detected
 - 1e34592 garnet: sepolicy: allow system server to write securityfs
@@ -49,11 +107,6 @@
 - 5bfa9f2 garnet: updating the manifest target level to 7
 - d6f2347 garnet: sepolicy: Associate eSimSwitcher app to coredomain
 - 0e915a8 garnet: power-libperfmgr: Update included soong namespaces
-- aa8b795 garnet: fix charge limit write failure and stop mi_thermald overriding it
-- fcc786f garnet: audio: Add ViPER4Android effect
-- 542c295 garnet: Enable R8 optimizations for system_server and SystemUI
-- 3ad49a0 garnet: Drop add_power_save (already set in vendor) and silence noisy log tags
-- d6df249 garnet: Add missing RKPD props from stock rom
 
 ### vendor_xiaomi_garnet
 
