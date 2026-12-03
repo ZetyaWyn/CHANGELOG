@@ -1,5 +1,39 @@
 # Changelog
 
+## 2026-12-03
+
+### device_xiaomi_garnet
+
+- No new commits.
+
+### vendor_xiaomi_garnet
+
+- No new commits.
+
+### device_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### vendor_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### hardware_dolby
+
+- bf45554 dolby: Stream custom hero videos via in-process MediaDataSource
+- d489ef3 dolby: Fix custom hero video playback and sheet preview handling
+- d3e1b68 dolby: Add custom image/GIF/video hero card background with live preview
+- b67dcfb dolby: Update hero card to One UI layered-disc animation and clean title
+
+### Kernel
+
+- [android_kernel_xiaomi_sm7435](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435/commits/16.2/)
+
+### Kernel Modules
+
+- [android_kernel_xiaomi_sm7435-modules](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435-modules/commits/lineage-23.2/)
+
+
 ## 2026-12-02
 
 ### device_xiaomi_garnet
