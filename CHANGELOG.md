@@ -4,6 +4,8 @@
 
 ### device_xiaomi_garnet
 
+- 6b098b0 garnet: sepolicy: Drop duplicate QCOM property declarations and contexts
+- d3fe440 garnet: sepolicy: Drop duplicate vendor_ssr_prop declaration
 - 9170f6f garnet: props: Move persist.camera.aux.packagelist to system.prop
 - 913b360 garnet: sepolicy: Silence kdevtmpfs write denials
 - 827479e garnet: sepolicy: Label and allow vendor SSR and modem diag props
