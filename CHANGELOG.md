@@ -1,5 +1,42 @@
 # Changelog
 
+## 2026-12-04
+
+### device_xiaomi_garnet
+
+- 9170f6f garnet: props: Move persist.camera.aux.packagelist to system.prop
+- 913b360 garnet: sepolicy: Silence kdevtmpfs write denials
+- 827479e garnet: sepolicy: Label and allow vendor SSR and modem diag props
+- 2293172 garnet: sepolicy: Allow init rw access to vendor_sysfs_sd
+
+### vendor_xiaomi_garnet
+
+- No new commits.
+
+### device_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### vendor_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### hardware_dolby
+
+- 968a665 dolby: Update README
+- c5c3d9a dolby: Update existing translations and add 9 new languages
+- 5a68081 dolby: Move non-vendor audio offload props to PRODUCT_SYSTEM_PROPERTIES
+- f0f8593 dolby: Strip audio track from custom hero videos on import
+
+### Kernel
+
+- [android_kernel_xiaomi_sm7435](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435/commits/16.2/)
+
+### Kernel Modules
+
+- [android_kernel_xiaomi_sm7435-modules](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435-modules/commits/lineage-23.2/)
+
+
 ## 2026-12-03
 
 ### device_xiaomi_garnet
