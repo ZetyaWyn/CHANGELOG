@@ -4,7 +4,13 @@
 
 ### device_xiaomi_garnet
 
-- No new commits.
+- d4369ce garnet: sepolicy: Drop duplicate QCOM property declarations and contexts
+- 3fdf08e garnet: props: Move persist.camera.aux.packagelist to system.prop
+- 5f08e4b garnet: sepolicy: Silence kdevtmpfs write denials
+- d05d03e garnet: sepolicy: Label and allow vendor SSR and modem diag props
+- 3ee4da8 garnet: sepolicy: Allow init rw access to vendor_sysfs_sd
+- df0049f garnet: audio: Register shoebox effect in audio_effects.xml
+- ed27b74 garnet: Drop audio.offload.video from vendor.prop
 
 ### vendor_xiaomi_garnet
 
@@ -20,6 +26,8 @@
 
 ### hardware_dolby
 
+- 7f2994d dolby: Fix codec2 HIDL shim objcpy ABI and drop unused sepolicy dir
+- 37b15df dolby: Patch libswspatializer_ext to use libstagefright_foundation-v33
 - fa53e7c dolby: fix random reboots on early boot
 - d53f28a dolby: link libswspatializer_ext against libstagefright_foundation-v33
 
@@ -36,12 +44,7 @@
 
 ### device_xiaomi_garnet
 
-- 6b098b0 garnet: sepolicy: Drop duplicate QCOM property declarations and contexts
 - d3fe440 garnet: sepolicy: Drop duplicate vendor_ssr_prop declaration
-- 9170f6f garnet: props: Move persist.camera.aux.packagelist to system.prop
-- 913b360 garnet: sepolicy: Silence kdevtmpfs write denials
-- 827479e garnet: sepolicy: Label and allow vendor SSR and modem diag props
-- 2293172 garnet: sepolicy: Allow init rw access to vendor_sysfs_sd
 
 ### vendor_xiaomi_garnet
 
@@ -109,8 +112,6 @@
 
 ### device_xiaomi_garnet
 
-- 8445fa7 garnet: audio: Register shoebox effect in audio_effects.xml
-- a60aed8 garnet: Drop audio.offload.video from vendor.prop
 - 7c3990a garnet: Enable lazy RCU on all CPUs
 - 6f357c2 Revert "garnet: power: tune powerhint for battery"
 - 649c16d garnet: audio: Remove V4A/DSEE effects and add MiSound FX
