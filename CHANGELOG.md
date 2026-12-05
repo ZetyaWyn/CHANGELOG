@@ -26,6 +26,7 @@
 
 ### hardware_dolby
 
+- 72ebb2c dolby: Drain retired handles on standby and guard VoIP audio mode
 - 7f2994d dolby: Fix codec2 HIDL shim objcpy ABI and drop unused sepolicy dir
 - 37b15df dolby: Patch libswspatializer_ext to use libstagefright_foundation-v33
 - fa53e7c dolby: fix random reboots on early boot
