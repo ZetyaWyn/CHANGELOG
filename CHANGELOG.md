@@ -1,5 +1,38 @@
 # Changelog
 
+## 2026-12-06
+
+### device_xiaomi_garnet
+
+- No new commits.
+
+### vendor_xiaomi_garnet
+
+- 1fa6b30 sm8450-common: Load the unbindable ports shim in netmgrd
+- 1b61885 garnet: Bring back 863 GPU driver
+- 85501b3 garnet:Update OnePlus 9R audio effects libraries
+
+### device_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### vendor_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### hardware_dolby
+
+- No new commits.
+
+### Kernel
+
+- [android_kernel_xiaomi_sm7435](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435/commits/16.2/)
+
+### Kernel Modules
+
+- [android_kernel_xiaomi_sm7435-modules](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435-modules/commits/lineage-23.2/)
+
+
 ## 2026-12-05
 
 ### device_xiaomi_garnet
@@ -218,7 +251,6 @@
 ### vendor_xiaomi_garnet
 
 - ddb5d62 garnet: Shim tee blobs with libion_shim
-- 357f991 sm8450-common: Load the unbindable ports shim in netmgrd
 - d772d35 garnet: vintf: fix AIDL c2 manifest
 - ab6f092 garnet: Switch Codec2 HAL from HIDL to AIDL
 - 958062d Revert "vendor: drop C2"
@@ -1129,7 +1161,7 @@
 
 ### vendor_xiaomi_garnet
 
-- e161684 garnet:Update OnePlus 9R audio effects libraries
+- No new commits.
 
 ### device_xiaomi_garnet-miuicamera
 
