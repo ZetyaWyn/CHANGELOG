@@ -8,8 +8,9 @@
 
 ### vendor_xiaomi_garnet
 
-- 1fa6b30 sm8450-common: Load the unbindable ports shim in netmgrd
-- 1b61885 garnet: Bring back 863 GPU driver
+- a9dcea8 garnet: netmgrd: Link against libnetmgrportutils instead of shim
+- 0d7cb60 sm8450-common: Load the unbindable ports shim in netmgrd
+- 40ba467 garnet: Bring back 863 GPU driver
 - 85501b3 garnet:Update OnePlus 9R audio effects libraries
 
 ### device_xiaomi_garnet-miuicamera
