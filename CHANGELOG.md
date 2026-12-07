@@ -1,5 +1,36 @@
 # Changelog
 
+## 2026-12-07
+
+### device_xiaomi_garnet
+
+- 35ac0b7 garnet: Optimizing dalvik heap configs
+
+### vendor_xiaomi_garnet
+
+- 711b425 garnet: Bring back 863 GPU driver
+
+### device_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### vendor_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### hardware_dolby
+
+- No new commits.
+
+### Kernel
+
+- [android_kernel_xiaomi_sm7435](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435/commits/16.2/)
+
+### Kernel Modules
+
+- [android_kernel_xiaomi_sm7435-modules](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435-modules/commits/lineage-23.2/)
+
+
 ## 2026-12-06
 
 ### device_xiaomi_garnet
@@ -10,7 +41,6 @@
 
 - a9dcea8 garnet: netmgrd: Link against libnetmgrportutils instead of shim
 - 0d7cb60 sm8450-common: Load the unbindable ports shim in netmgrd
-- 40ba467 garnet: Bring back 863 GPU driver
 - 85501b3 garnet:Update OnePlus 9R audio effects libraries
 
 ### device_xiaomi_garnet-miuicamera
