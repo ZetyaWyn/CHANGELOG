@@ -8,7 +8,7 @@
 
 ### vendor_xiaomi_garnet
 
-- No new commits.
+- 8d13a6a garnet: Raise C2 encoder bitrate cap to 160Mbps and disable CAC throttling
 
 ### device_xiaomi_garnet-miuicamera
 
