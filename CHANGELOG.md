@@ -8,6 +8,7 @@
 
 ### vendor_xiaomi_garnet
 
+- fad4f85 garnet: update Adreno 710 GPU blobs to V@0840.0 (512.840.0)
 - 44dd7f2 garnet: Enable 4K30 EIS in CamX vsquality
 
 ### device_xiaomi_garnet-miuicamera
