@@ -4,7 +4,7 @@
 
 ### device_xiaomi_garnet
 
-- No new commits.
+- 22d200d garnet: rootdir: Move ZRAM setup to init.sm7435.rc and switch to lz4k_oplus
 
 ### vendor_xiaomi_garnet
 
