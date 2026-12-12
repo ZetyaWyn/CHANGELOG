@@ -1,5 +1,41 @@
 # Changelog
 
+## 2026-12-12
+
+### device_xiaomi_garnet
+
+- 4bd4eac garnet: Add libhash_memory_shim for QTI display blobs
+- 4ab1ae1 garnet: Switch to QTI PerfD
+- e79ec7a garnet: parts: Add automatic game detection and per-app touch boost
+- 818eee1 garnet: parts: Add Touch & Game Control settings
+- cbdf549 garnet: sepolicy & init: Expose FocalTech touchpanel and bump_sample_rate nodes
+
+### vendor_xiaomi_garnet
+
+- c14fe1e garnet: Link libcomposerextn.qti and liblayerext.qti against libhash_memory_shim
+- 58eeb1b garnet: Import QTI PerfD blobs
+
+### device_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### vendor_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### hardware_dolby
+
+- No new commits.
+
+### Kernel
+
+- [android_kernel_xiaomi_sm7435](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435/commits/16.2/)
+
+### Kernel Modules
+
+- [android_kernel_xiaomi_sm7435-modules](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435-modules/commits/lineage-23.2/)
+
+
 ## 2026-12-10
 
 ### device_xiaomi_garnet
