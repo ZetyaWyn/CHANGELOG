@@ -1,5 +1,37 @@
 # Changelog
 
+## 2026-12-13
+
+### device_xiaomi_garnet
+
+- 5971fc7 garnet: sepolicy: Address poweropt, fingerprint perf, and MiuiCamera denials
+- d821c00 garnet: Add 4-priority Smart Charging Engine and XiaomiParts UI
+
+### vendor_xiaomi_garnet
+
+- No new commits.
+
+### device_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### vendor_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### hardware_dolby
+
+- No new commits.
+
+### Kernel
+
+- [android_kernel_xiaomi_sm7435](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435/commits/16.2/)
+
+### Kernel Modules
+
+- [android_kernel_xiaomi_sm7435-modules](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435-modules/commits/lineage-23.2/)
+
+
 ## 2026-12-12
 
 ### device_xiaomi_garnet
