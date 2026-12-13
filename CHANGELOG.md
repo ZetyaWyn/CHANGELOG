@@ -4,12 +4,27 @@
 
 ### device_xiaomi_garnet
 
+- 99b68e6 garnet: Drop crashing SilkyScrolls LM plugin
+- 03fa0dd garnet: Drop non-existent vendor/lib64/liblayerext.qti.so from libtinyxml2-v34 fixup
+- 76ebf13 garnet: sepolicy: Label AIDL IPasrManager memory service
+- 83fc4dc garnet: sepolicy: Allow vendor_hal_perf_default net_admin capability
+- d2847ff garnet: sepolicy: Allow servicemanager binder call to poweroptservice
+- 72056cb garnet: Patch poweropt/lm/layerext blobs to use libtinyxml2-v34
+- dd2d817 garnet: proprietary-files: Add MODULE_SUFFIX=_system_ext to vendor.qti.qspmhal@1.0.so
+- f3d6b6e garnet: sepolicy: Label vendor.qti.hardware.perf2-hal-service
+- 595daac garnet: sepolicy: Label libcom.xiaomi.metadatautils.so as same_process_hal_file
+- 2ef8c77 garnet: sepolicy: Allow vendor_hal_gnss_qti to read DMA-BUF system heap
+- a448e4d garnet: props: Drop persist.vendor.sys.modem.diag=0
+- 14a66ec garnet: sepolicy: Silence mi_thermald battery supply write denials
 - 5971fc7 garnet: sepolicy: Address poweropt, fingerprint perf, and MiuiCamera denials
 - d821c00 garnet: Add 4-priority Smart Charging Engine and XiaomiParts UI
 
 ### vendor_xiaomi_garnet
 
-- No new commits.
+- 249fcd6 garnet: Drop crashing SilkyScrolls LM plugin
+- af0dd0b garnet: Patch poweropt/lm/layerext blobs to use libtinyxml2-v34
+- a5f5956 garnet: Fix missing vendor vendor.qti.qspmhal@1.0.so module
+- 62f122f garnet: Fix AIDL interface declaration in perf2-hal-service.rc
 
 ### device_xiaomi_garnet-miuicamera
 
