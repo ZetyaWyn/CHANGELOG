@@ -1,5 +1,40 @@
 # Changelog
 
+## 2026-12-14
+
+### device_xiaomi_garnet
+
+- 001cee1 garnet: thermal-engine: Tune CPU gold (87C) and skin (48C) thresholds
+- b34a961 garnet: charging: Fix charge_control_limit and night_charging permissions on boot
+- 4cf2c2e garnet: charging: Detect Heavy Load via GPU clock instead of sconfig
+- 1c49483 garnet: Switch from mi_thermald to thermal-engine-v2
+- 884a286 garnet: parts: Drop Xiaomi thermal profile settings
+
+### vendor_xiaomi_garnet
+
+- 780b602 garnet: Drop mi_thermald and enable thermal-engine-v2
+
+### device_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### vendor_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### hardware_dolby
+
+- No new commits.
+
+### Kernel
+
+- [android_kernel_xiaomi_sm7435](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435/commits/16.2/)
+
+### Kernel Modules
+
+- [android_kernel_xiaomi_sm7435-modules](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435-modules/commits/lineage-23.2/)
+
+
 ## 2026-12-13
 
 ### device_xiaomi_garnet
