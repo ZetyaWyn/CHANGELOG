@@ -1,5 +1,37 @@
 # Changelog
 
+## 2026-12-15
+
+### device_xiaomi_garnet
+
+- 13d8d18 garnet: thermal: Tune thermal-engine.conf with cpu-cluster1 caps
+- 7d9e2ad garnet: charging: Detect Heavy Load via quiet_therm skin temp
+
+### vendor_xiaomi_garnet
+
+- a5ec7ff garnet: thermal: Pass -c config flag to thermal-engine-v2
+
+### device_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### vendor_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### hardware_dolby
+
+- No new commits.
+
+### Kernel
+
+- [android_kernel_xiaomi_sm7435](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435/commits/16.2/)
+
+### Kernel Modules
+
+- [android_kernel_xiaomi_sm7435-modules](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435-modules/commits/lineage-23.2/)
+
+
 ## 2026-12-14
 
 ### device_xiaomi_garnet
