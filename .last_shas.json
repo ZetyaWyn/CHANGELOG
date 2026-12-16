@@ -1,7 +1,7 @@
 {
-  "device_xiaomi_garnet": "e98c6356f8e2af9e322d05e0a869fca27f5952f0",
-  "vendor_xiaomi_garnet": "569569bbb19de10c111e2fdc23ba06d7a03bd1c2",
+  "device_xiaomi_garnet": "9a1c63d8b442d3a3191b9df42092354ed453ea96",
+  "vendor_xiaomi_garnet": "589d505c7c23d5350feaf2e6eda4d0418c9a68f8",
   "device_xiaomi_garnet-miuicamera": "48d41d84762700b1dd2d875f4845bf915c57b8f3",
   "vendor_xiaomi_garnet-miuicamera": "3c451915203a3ce4c0360c319437fe5ce84386a6",
-  "hardware_dolby": "d9e3d7d06fec233951c60aceb26bab102dbc8bb9"
+  "hardware_dolby": "37aacc68984752df9f08708ebe52de47fedb05e7"
 }

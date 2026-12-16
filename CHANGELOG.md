@@ -4,11 +4,11 @@
 
 ### device_xiaomi_garnet
 
-- e98c635 garnet: parts: Add Thermal Engine v2 UI and per-app profiles
+- 9a1c63d garnet: parts: Add Thermal Engine v2 UI and per-app profiles
 
 ### vendor_xiaomi_garnet
 
-- 569569b garnet: thermal: Add gaming and video thermal-engine-v2 services
+- 589d505 garnet: thermal: Add gaming and video thermal-engine-v2 services
 
 ### device_xiaomi_garnet-miuicamera
 
@@ -20,6 +20,7 @@
 
 ### hardware_dolby
 
+- 37aacc6 dolby: Explicitly enable GEQ_ENABLE (109) when applying EQ gains
 - d9e3d7d dolby: Credit Xiaomi Sound integration in CreditsDialog
 - 4de70db dolby: Port upstream M3 Expressive animations and optimize pager transitions
 - cd4c931 dolby: Polish UI, fluid nav animations, live output device, and screen-recorder restore
