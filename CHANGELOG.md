@@ -4,11 +4,11 @@
 
 ### device_xiaomi_garnet
 
-- No new commits.
+- e98c635 garnet: parts: Add Thermal Engine v2 UI and per-app profiles
 
 ### vendor_xiaomi_garnet
 
-- No new commits.
+- 569569b garnet: thermal: Add gaming and video thermal-engine-v2 services
 
 ### device_xiaomi_garnet-miuicamera
 
