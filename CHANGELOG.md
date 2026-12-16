@@ -1,5 +1,41 @@
 # Changelog
 
+## 2026-12-16
+
+### device_xiaomi_garnet
+
+- No new commits.
+
+### vendor_xiaomi_garnet
+
+- No new commits.
+
+### device_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### vendor_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### hardware_dolby
+
+- d9e3d7d dolby: Credit Xiaomi Sound integration in CreditsDialog
+- 4de70db dolby: Port upstream M3 Expressive animations and optimize pager transitions
+- cd4c931 dolby: Polish UI, fluid nav animations, live output device, and screen-recorder restore
+- 059ebf1 dolby: Drain retired handles on standby and guard VoIP audio mode
+- 72df9c2 dolby: Fix codec2 HIDL shim objcpy ABI and drop unused sepolicy dir
+- e359072 dolby: link libswspatializer_ext against libstagefright_foundation-v33
+
+### Kernel
+
+- [android_kernel_xiaomi_sm7435](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435/commits/16.2/)
+
+### Kernel Modules
+
+- [android_kernel_xiaomi_sm7435-modules](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435-modules/commits/lineage-23.2/)
+
+
 ## 2026-12-15
 
 ### device_xiaomi_garnet
@@ -334,11 +370,8 @@
 
 ### hardware_dolby
 
-- 72ebb2c dolby: Drain retired handles on standby and guard VoIP audio mode
-- 7f2994d dolby: Fix codec2 HIDL shim objcpy ABI and drop unused sepolicy dir
 - 37b15df dolby: Patch libswspatializer_ext to use libstagefright_foundation-v33
 - fa53e7c dolby: fix random reboots on early boot
-- d53f28a dolby: link libswspatializer_ext against libstagefright_foundation-v33
 
 ### Kernel
 
