@@ -4,6 +4,7 @@
 
 ### device_xiaomi_garnet
 
+- 1e752ed garnet : parts: add Smart Resolution and per-app scaling
 - 4d628f4 Revert "garnet: overlay: Use 4G instead of LTE icon for save statusbar space"
 - a305255 garnet: props: Fix SurfaceFlinger idle timer and drop legacy props
 - c3dd535 garnet: parts: Fix search bar overlap and scroll offset in Per-app touch boost
