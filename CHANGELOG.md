@@ -4,16 +4,17 @@
 
 ### device_xiaomi_garnet
 
-- 1aa6132 Revert "garnet: overlay: Use 4G instead of LTE icon for save statusbar space"
-- 3f4aa40 garnet: props: Fix SurfaceFlinger idle timer and drop legacy props
-- d956296 garnet: parts: Fix search bar overlap and scroll offset in Per-app touch boost
-- 158f139 Revert "garnet: rootdir: Do not allow foreground tasks to run on CPU7"
-- 7547726 garnet: parts: Add Thermal Engine v2 UI and per-app profiles
+- 4d628f4 Revert "garnet: overlay: Use 4G instead of LTE icon for save statusbar space"
+- a305255 garnet: props: Fix SurfaceFlinger idle timer and drop legacy props
+- c3dd535 garnet: parts: Fix search bar overlap and scroll offset in Per-app touch boost
+- 2f33323 Revert "garnet: rootdir: Do not allow foreground tasks to run on CPU7"
+- 19015ed garnet: parts: Add Thermal Engine v2 UI and per-app profiles
 - 7af2f25 garnet: charging:dropped gpu dectection and Detect Heavy Load via quiet_therm skin temp
 
 ### vendor_xiaomi_garnet
 
-- No new commits.
+- e38ff95 garnet: perf: Disable prekill/SilkyScroll and add 120Hz prefling GPU floor
+- acef162 garnet: thermal: Add gaming and video thermal-engine-v2 services
 
 ### device_xiaomi_garnet-miuicamera
 
@@ -44,7 +45,7 @@
 
 ### vendor_xiaomi_garnet
 
-- 792da12 garnet: perf: Disable prekill/SilkyScroll and add 120Hz prefling GPU floor
+- No new commits.
 
 ### device_xiaomi_garnet-miuicamera
 
@@ -75,7 +76,7 @@
 
 ### vendor_xiaomi_garnet
 
-- 589d505 garnet: thermal: Add gaming and video thermal-engine-v2 services
+- No new commits.
 
 ### device_xiaomi_garnet-miuicamera
 
