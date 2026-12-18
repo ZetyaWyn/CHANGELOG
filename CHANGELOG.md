@@ -1,13 +1,45 @@
 # Changelog
 
+## 2026-12-18
+
+### device_xiaomi_garnet
+
+- ac7b95b garnet: props: Fix SurfaceFlinger idle timer and drop legacy props
+- f76619e garnet: parts: Fix search bar overlap and scroll offset in Per-app touch boost
+- 9084e7e Revert "garnet: rootdir: Do not allow foreground tasks to run on CPU7"
+- b2caa06 garnet: parts: Add Thermal Engine v2 UI and per-app profiles
+- 7af2f25 garnet: charging:dropped gpu dectection and Detect Heavy Load via quiet_therm skin temp
+
+### vendor_xiaomi_garnet
+
+- No new commits.
+
+### device_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### vendor_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### hardware_dolby
+
+- No new commits.
+
+### Kernel
+
+- [android_kernel_xiaomi_sm7435](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435/commits/16.2/)
+
+### Kernel Modules
+
+- [android_kernel_xiaomi_sm7435-modules](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435-modules/commits/lineage-23.2/)
+
+
 ## 2026-12-17
 
 ### device_xiaomi_garnet
 
-- 65671e5 garnet: props: Fix SurfaceFlinger idle timer and drop legacy props
-- 3030d44 garnet: parts: Fix search bar overlap and scroll offset in Per-app touch boost
-- 0fa451c Revert "garnet: rootdir: Do not allow foreground tasks to run on CPU7"
-- 3d448a9 garnet: parts: Add Thermal Engine v2 UI and per-app profiles
+- No new commits.
 
 ### vendor_xiaomi_garnet
 
