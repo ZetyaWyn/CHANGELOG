@@ -4,10 +4,11 @@
 
 ### device_xiaomi_garnet
 
-- ac7b95b garnet: props: Fix SurfaceFlinger idle timer and drop legacy props
-- f76619e garnet: parts: Fix search bar overlap and scroll offset in Per-app touch boost
-- 9084e7e Revert "garnet: rootdir: Do not allow foreground tasks to run on CPU7"
-- b2caa06 garnet: parts: Add Thermal Engine v2 UI and per-app profiles
+- 20c8810 Revert "garnet: overlay: Use 4G instead of LTE icon for save statusbar space"
+- d371a7b garnet: props: Fix SurfaceFlinger idle timer and drop legacy props
+- f7073a3 garnet: parts: Fix search bar overlap and scroll offset in Per-app touch boost
+- 51d5f7f Revert "garnet: rootdir: Do not allow foreground tasks to run on CPU7"
+- 45ec5db garnet: parts: Add Thermal Engine v2 UI and per-app profiles
 - 7af2f25 garnet: charging:dropped gpu dectection and Detect Heavy Load via quiet_therm skin temp
 
 ### vendor_xiaomi_garnet
