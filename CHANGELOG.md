@@ -5,7 +5,6 @@
 ### device_xiaomi_garnet
 
 - 74cdce6 garnet: parts: Rewrite XiaomiParts in Kotlin and enable R8 optimization
-- 2c415de garnet: parts: Migrate to Kotlin, sync translations, and enable R8 optimization
 
 ### vendor_xiaomi_garnet
 
