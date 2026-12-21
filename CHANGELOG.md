@@ -1,5 +1,50 @@
 # Changelog
 
+## 2026-12-21
+
+### device_xiaomi_garnet
+
+- f356c23 garnet: parts: Rewrite in Kotlin and enable R8 optimization
+- b2ec544 garnet : parts: add Smart Resolution and per-app scaling
+- b0f0a6d Revert "garnet: rootdir: Do not allow foreground tasks to run on CPU7"
+- f9018b0 Revert "garnet: overlay: Use 4G instead of LTE icon for save statusbar space"
+- 0f99c1d garnet: props: Fix SurfaceFlinger idle timer and drop legacy props
+- ec7ac95 garnet: parts: Fix search bar overlap and scroll offset in Per-app touch boost
+- 950d8d3 garnet: charging: Fix charge_control_limit and night_charging permissions on boot
+- 07e33d7 garnet: props: Drop persist.vendor.sys.modem.diag=0
+- 02ec888 garnet: sepolicy: Label Xiaomi camera plugin libs as SP-HAL
+- 350deed garnet: sepolicy: Silence mi_thermald battery supply write denials
+- 0a86500 garnet: sepolicy: Allow vendor_hal_gnss_qti to read DMA-BUF system heap
+- ce3b4bd garnet: Add 4-priority Smart Charging Engine and XiaomiParts UI
+- 8c2b81a garnet: Switch to QTI PerfD
+
+### vendor_xiaomi_garnet
+
+- 2b01f72 garnet: perf: Add 120Hz prefling GPU floor and PID affine
+- 6090859 garnet: Switch to QTI PerfD
+
+### device_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### vendor_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### hardware_dolby
+
+- a49fb21 dolby: Fix Bluetooth per-device audio memory
+- d61170e dolby: Drop QCOM effects, fix first-boot EQ retry, and polish EQ UI
+
+### Kernel
+
+- [android_kernel_xiaomi_sm7435](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435/commits/16.2/)
+
+### Kernel Modules
+
+- [android_kernel_xiaomi_sm7435-modules](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435-modules/commits/lineage-23.2/)
+
+
 ## 2026-12-19
 
 ### device_xiaomi_garnet
@@ -35,11 +80,6 @@
 
 ### device_xiaomi_garnet
 
-- 1e752ed garnet : parts: add Smart Resolution and per-app scaling
-- 4d628f4 Revert "garnet: overlay: Use 4G instead of LTE icon for save statusbar space"
-- a305255 garnet: props: Fix SurfaceFlinger idle timer and drop legacy props
-- c3dd535 garnet: parts: Fix search bar overlap and scroll offset in Per-app touch boost
-- 2f33323 Revert "garnet: rootdir: Do not allow foreground tasks to run on CPU7"
 - 19015ed garnet: parts: Add Thermal Engine v2 UI and per-app profiles
 - 7af2f25 garnet: charging:dropped gpu dectection and Detect Heavy Load via quiet_therm skin temp
 
@@ -174,7 +214,6 @@
 ### device_xiaomi_garnet
 
 - 001cee1 garnet: thermal-engine: Tune CPU gold (87C) and skin (48C) thresholds
-- b34a961 garnet: charging: Fix charge_control_limit and night_charging permissions on boot
 - 4cf2c2e garnet: charging: Detect Heavy Load via GPU clock instead of sconfig
 - 1c49483 garnet: Switch from mi_thermald to thermal-engine-v2
 - 884a286 garnet: parts: Drop Xiaomi thermal profile settings
@@ -217,11 +256,7 @@
 - dd2d817 garnet: proprietary-files: Add MODULE_SUFFIX=_system_ext to vendor.qti.qspmhal@1.0.so
 - f3d6b6e garnet: sepolicy: Label vendor.qti.hardware.perf2-hal-service
 - 595daac garnet: sepolicy: Label libcom.xiaomi.metadatautils.so as same_process_hal_file
-- 2ef8c77 garnet: sepolicy: Allow vendor_hal_gnss_qti to read DMA-BUF system heap
-- a448e4d garnet: props: Drop persist.vendor.sys.modem.diag=0
-- 14a66ec garnet: sepolicy: Silence mi_thermald battery supply write denials
 - 5971fc7 garnet: sepolicy: Address poweropt, fingerprint perf, and MiuiCamera denials
-- d821c00 garnet: Add 4-priority Smart Charging Engine and XiaomiParts UI
 
 ### vendor_xiaomi_garnet
 
@@ -256,7 +291,6 @@
 ### device_xiaomi_garnet
 
 - 4bd4eac garnet: Add libhash_memory_shim for QTI display blobs
-- 4ab1ae1 garnet: Switch to QTI PerfD
 - e79ec7a garnet: parts: Add automatic game detection and per-app touch boost
 - 818eee1 garnet: parts: Add Touch & Game Control settings
 - cbdf549 garnet: sepolicy & init: Expose FocalTech touchpanel and bump_sample_rate nodes
