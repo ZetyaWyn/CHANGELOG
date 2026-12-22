@@ -4,10 +4,13 @@
 
 ### device_xiaomi_garnet
 
+- 75a605a garnet: sepolicy: allow capabilityconfigstore to read dbg prop
+- a906ffc garnet: sepolicy: address vendor_hal_perf_default denials
 - 0d5cd87 garnet: extract-files: Patch PowerOpt blobs to use libtinyxml2-v34
 
 ### vendor_xiaomi_garnet
 
+- b9bee35 garnet: Update thermal configurations
 - 77f8775 garnet: Patch PowerOpt blobs to use libtinyxml2-v34
 
 ### device_xiaomi_garnet-miuicamera
