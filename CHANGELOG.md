@@ -4,6 +4,7 @@
 
 ### device_xiaomi_garnet
 
+- f0e8000 garnet: parts: Add dynamic high-rate gyro boost for games
 - 75a605a garnet: sepolicy: allow capabilityconfigstore to read dbg prop
 - a906ffc garnet: sepolicy: address vendor_hal_perf_default denials
 - 0d5cd87 garnet: extract-files: Patch PowerOpt blobs to use libtinyxml2-v34
@@ -23,7 +24,7 @@
 
 ### hardware_dolby
 
-- No new commits.
+- c402a8c dolby: Route 20-band GEQ and ViPER curves through DynamicsProcessing
 
 ### Kernel
 
