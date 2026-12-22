@@ -1,5 +1,36 @@
 # Changelog
 
+## 2026-12-22
+
+### device_xiaomi_garnet
+
+- 0d5cd87 garnet: extract-files: Patch PowerOpt blobs to use libtinyxml2-v34
+
+### vendor_xiaomi_garnet
+
+- 77f8775 garnet: Patch PowerOpt blobs to use libtinyxml2-v34
+
+### device_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### vendor_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### hardware_dolby
+
+- No new commits.
+
+### Kernel
+
+- [android_kernel_xiaomi_sm7435](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435/commits/16.2/)
+
+### Kernel Modules
+
+- [android_kernel_xiaomi_sm7435-modules](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435-modules/commits/lineage-23.2/)
+
+
 ## 2026-12-21
 
 ### device_xiaomi_garnet
