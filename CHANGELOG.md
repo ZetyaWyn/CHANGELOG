@@ -4,6 +4,7 @@
 
 ### device_xiaomi_garnet
 
+- a586538 garnet: sepolicy: allow vendor_hal_perf_default to read composer and kernel proc files
 - 47ce73c garnet: parts: Gate touch boost, super-res, and edge mode to games
 
 ### vendor_xiaomi_garnet
@@ -20,7 +21,7 @@
 
 ### hardware_dolby
 
-- No new commits.
+- e627f2c dolby: Bypass audio effects during calls, ringtones, and idle notifications
 
 ### Kernel
 
