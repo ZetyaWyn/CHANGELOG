@@ -20,7 +20,7 @@
 
 ### hardware_dolby
 
-- No new commits.
+- e81c15d dolby: Overhaul Xiaomi Sound scenario DSP, AutoEQ, and UI cleanup
 
 ### Kernel
 
