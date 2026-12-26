@@ -1,5 +1,38 @@
 # Changelog
 
+## 2026-12-26
+
+### device_xiaomi_garnet
+
+- d9702c3 garnet: parts: Fix stale selection state in per-app resolution
+
+### vendor_xiaomi_garnet
+
+- 3f87e3e garnet: Add stock misound_asc_model.tflite for Xiaomi Sound ASC
+
+### device_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### vendor_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### hardware_dolby
+
+- 86a6f21 dolby: Add Xiaomi Sound support and overhaul audio pipeline
+- a904046 dolby: Fix codec2 HIDL shim objcpy ABI and drop unused sepolicy dir
+- 3e24fd6 dolby: link libswspatializer_ext against libstagefright_foundation-v33
+
+### Kernel
+
+- [android_kernel_xiaomi_sm7435](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435/commits/16.2/)
+
+### Kernel Modules
+
+- [android_kernel_xiaomi_sm7435-modules](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435-modules/commits/lineage-23.2/)
+
+
 ## 2026-12-24
 
 ### device_xiaomi_garnet
@@ -263,8 +296,6 @@
 - 4de70db dolby: Port upstream M3 Expressive animations and optimize pager transitions
 - cd4c931 dolby: Polish UI, fluid nav animations, live output device, and screen-recorder restore
 - 059ebf1 dolby: Drain retired handles on standby and guard VoIP audio mode
-- 72df9c2 dolby: Fix codec2 HIDL shim objcpy ABI and drop unused sepolicy dir
-- e359072 dolby: link libswspatializer_ext against libstagefright_foundation-v33
 
 ### Kernel
 
