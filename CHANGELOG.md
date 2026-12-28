@@ -4,11 +4,13 @@
 
 ### device_xiaomi_garnet
 
+- d7811aa garnet: Drop recovery from AB_OTA_PARTITIONS
 - 46284ea garnet: Fix super size, OTA config and GApps space
 - a3c5498 garnet: props: enable auto_latch_unsignaled and HWC strategy prediction
 
 ### vendor_xiaomi_garnet
 
+- 1dcc5d7 garnet: thermal: tune thermal-normal and thermal-tgame thresholds
 - 97115bc garnet: perf: update perfboostselection whitelist for AOSP apps
 - b9ba8e0 garnet: perf: enable expensive rendering hint for smoother UI blur
 - 54a5720 garnet: perf: disable unsupported camera cpuset resource nodes
