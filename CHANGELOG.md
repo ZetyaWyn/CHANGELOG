@@ -1,5 +1,38 @@
 # Changelog
 
+## 2026-12-28
+
+### device_xiaomi_garnet
+
+- a3c5498 garnet: props: enable auto_latch_unsignaled and HWC strategy prediction
+
+### vendor_xiaomi_garnet
+
+- 97115bc garnet: perf: update perfboostselection whitelist for AOSP apps
+- b9ba8e0 garnet: perf: enable expensive rendering hint for smoother UI blur
+- 54a5720 garnet: perf: disable unsupported camera cpuset resource nodes
+
+### device_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### vendor_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### hardware_dolby
+
+- No new commits.
+
+### Kernel
+
+- [android_kernel_xiaomi_sm7435](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435/commits/16.2/)
+
+### Kernel Modules
+
+- [android_kernel_xiaomi_sm7435-modules](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435-modules/commits/lineage-23.2/)
+
+
 ## 2026-12-27
 
 ### device_xiaomi_garnet
