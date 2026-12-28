@@ -4,7 +4,7 @@
 
 ### device_xiaomi_garnet
 
-- 190260f garnet: parts: Add Global Resolution and exclude camera apps
+- d7d82af garnet: parts: Add Global Resolution and exclude camera apps
 - d7811aa garnet: Drop recovery from AB_OTA_PARTITIONS
 - 46284ea garnet: Fix super size, OTA config and GApps space
 - a3c5498 garnet: props: enable auto_latch_unsignaled and HWC strategy prediction
