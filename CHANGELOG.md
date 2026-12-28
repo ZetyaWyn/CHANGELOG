@@ -4,6 +4,7 @@
 
 ### device_xiaomi_garnet
 
+- 46284ea garnet: Fix super size, OTA config and GApps space
 - a3c5498 garnet: props: enable auto_latch_unsignaled and HWC strategy prediction
 
 ### vendor_xiaomi_garnet
