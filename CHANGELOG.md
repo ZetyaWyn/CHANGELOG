@@ -1,10 +1,40 @@
 # Changelog
 
+## 2026-12-29
+
+### device_xiaomi_garnet
+
+- d056120 garnet: parts: Add Global Resolution and exclude camera apps
+
+### vendor_xiaomi_garnet
+
+- No new commits.
+
+### device_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### vendor_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### hardware_dolby
+
+- No new commits.
+
+### Kernel
+
+- [android_kernel_xiaomi_sm7435](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435/commits/16.2/)
+
+### Kernel Modules
+
+- [android_kernel_xiaomi_sm7435-modules](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435-modules/commits/lineage-23.2/)
+
+
 ## 2026-12-28
 
 ### device_xiaomi_garnet
 
-- d7d82af garnet: parts: Add Global Resolution and exclude camera apps
 - d7811aa garnet: Drop recovery from AB_OTA_PARTITIONS
 - 46284ea garnet: Fix super size, OTA config and GApps space
 - a3c5498 garnet: props: enable auto_latch_unsignaled and HWC strategy prediction
