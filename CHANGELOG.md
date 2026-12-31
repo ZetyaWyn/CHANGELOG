@@ -20,7 +20,7 @@
 
 ### hardware_dolby
 
-- No new commits.
+- 5a2a12f dolby: Restore ViPER bass, Dynamic system, and ViPER clarity
 
 ### Kernel
 
