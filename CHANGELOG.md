@@ -20,6 +20,7 @@
 
 ### hardware_dolby
 
+- 39fe6e8 dolby: Route ViPER bass, dynamic system, and clarity to external ViPER driver
 - 5a2a12f dolby: Restore ViPER bass, Dynamic system, and ViPER clarity
 
 ### Kernel
