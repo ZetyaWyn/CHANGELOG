@@ -1,5 +1,36 @@
 # Changelog
 
+## 2026-12-31
+
+### device_xiaomi_garnet
+
+- a3d9293 garnet: props: Set ro.miui.region per IN and GL SKU
+
+### vendor_xiaomi_garnet
+
+- aa3f6e0 garnet: camera: Disable NCS service and SAT multi-cam sync to fix ov64b40 flickering
+
+### device_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### vendor_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### hardware_dolby
+
+- No new commits.
+
+### Kernel
+
+- [android_kernel_xiaomi_sm7435](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435/commits/16.2/)
+
+### Kernel Modules
+
+- [android_kernel_xiaomi_sm7435-modules](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435-modules/commits/lineage-23.2/)
+
+
 ## 2026-12-29
 
 ### device_xiaomi_garnet
