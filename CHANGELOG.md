@@ -8,7 +8,7 @@
 
 ### vendor_xiaomi_garnet
 
-- No new commits.
+- 3e79f38 garnet: Add missing Leica 6.8 video filter LUTs
 
 ### device_xiaomi_garnet-miuicamera
 
