@@ -4,11 +4,16 @@
 
 ### device_xiaomi_garnet
 
+- 0715bf6 garnet: Silence unsupported QTI perfd resource error spam
+- b71df6d garnet: props: Tune SurfaceFlinger timers and drop aggressive HWUI overrides
 - a331304 garnet: Add perf_get_prop_extn shim and address hal_wifi_default denials
 - 6b4c9d3 garnet: overlay: Update deprecated display keys in power_profile.xml
 
 ### vendor_xiaomi_garnet
 
+- 4a8007f garnet: perf: Use GPU_MAX_POWER_LEVEL floor for expensive rendering hint
+- 009dd1f garnet: perf: Expose vendor.perf.expensive_rendering in perfconfigstore
+- 948ac9e garnet: perf: Restore Supported="no" for [0xF, 0x1] in targetresourceconfigs
 - 3ce1b8f garnet: Link libqti-perfd-client against libqti_perfd_client_shim
 - 695d0c8 garnet: perf: Drop unsupported LLCC/L3-prime opcodes and enable camera-daemon cpuset
 
