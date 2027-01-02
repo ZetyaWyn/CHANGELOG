@@ -1,5 +1,38 @@
 # Changelog
 
+## 2027-01-02
+
+### device_xiaomi_garnet
+
+- a331304 garnet: Add perf_get_prop_extn shim and address hal_wifi_default denials
+- 6b4c9d3 garnet: overlay: Update deprecated display keys in power_profile.xml
+
+### vendor_xiaomi_garnet
+
+- 3ce1b8f garnet: Link libqti-perfd-client against libqti_perfd_client_shim
+- 695d0c8 garnet: perf: Drop unsupported LLCC/L3-prime opcodes and enable camera-daemon cpuset
+
+### device_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### vendor_xiaomi_garnet-miuicamera
+
+- No new commits.
+
+### hardware_dolby
+
+- No new commits.
+
+### Kernel
+
+- [android_kernel_xiaomi_sm7435](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435/commits/16.2/)
+
+### Kernel Modules
+
+- [android_kernel_xiaomi_sm7435-modules](https://github.com/project-sm7435/android_kernel_xiaomi_sm7435-modules/commits/lineage-23.2/)
+
+
 ## 2027-01-01
 
 ### device_xiaomi_garnet
